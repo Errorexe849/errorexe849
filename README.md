@@ -8,13 +8,7 @@
   
   <br />
 
-  <!-- Custom Dancing GIFs -->
-  <p align="center">
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <img src="./assets/download.gif" width="180" alt="Chibi Dancing" />
-  </p>
 
-  <br />
 
   <!-- Anime Pixel Visitor Counter -->
   <img src="https://count.getloli.com/get/@errorexe849?theme=rule34" alt="Anime Counter" />
